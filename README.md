@@ -9,6 +9,22 @@ Time Machine drive is required.** The engine is Rust; the desktop UI is Tauri
 
 ---
 
+## Contents
+
+- [What it does](#what-it-does)
+- [Repository layout](#repository-layout)
+- [Build](#build)
+- [Quick start (CLI)](#quick-start-cli)
+- [Restore on another machine](#restore-on-another-machine)
+- [Desktop app](#desktop-app-1)
+- [S3 permissions](#s3-permissions)
+- [How backups work](#how-backups-work)
+- [Format](#format)
+- [Limitations](#limitations)
+- [Security notes](#security-notes)
+- [Tests](#tests)
+- [License](#license)
+
 ## What it does
 
 - Creates an APFS local snapshot with `tmutil`, mounts it read-only with
